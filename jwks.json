@@ -1,0 +1,10 @@
+{
+  "keys": [{
+    "alg": "PS256",
+    "kty": "RSA",
+    "use": "sig",
+    "kid": "matchmates-epic-key",
+    "n": "mPJDfIppzNYyZtxPMeoY4DmRei-NSsNcEnh5VsC8mzuePalJHLubJGg_h9dDAFQB2x-Gd8j3tmCB1DsXC7OCiCUy3TcnCvrQmMhCjla49CxA63ZlOHXCFxV6FHiULtRkGFDxovAZvOs0yX6OXN0h3DD5r9TzJZh1DFd9TziYXppShvutH63lQImmkCsiQelj7--9t0NubzJ5-Clca1J9pj7HvcGZ_Ckpg-6rUeNeJLjsDaPl6-P-xfpBh3xHJHUgpThAslX424z5oEpQFUaUgIbVlIa3hUjjd6ieGjpwhIaGQu5dDhN-96yixt6_6VvNHzNgZmrh5dpKKEKqFuY25Q",
+    "e": "AQAB"
+  }]
+}
